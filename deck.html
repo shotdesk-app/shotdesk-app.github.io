@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>샷 데스크 · 소개</title>
+<style>
+:root{--bg:#111316;--pn:#181b1f;--ink:#e9ebee;--mut:#9aa4af;--red:#e8251a;--go:#2fbf71;--blue:#4cc3ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Noto Sans KR",Segoe UI,Roboto,sans-serif;overflow:hidden}
+#deck{position:relative;height:100dvh;width:100vw;overflow:hidden}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:48px 24px 90px;text-align:center;opacity:0;transform:translateX(40px);transition:opacity .45s ease,transform .45s ease;pointer-events:none}
+.slide.on{opacity:1;transform:none;pointer-events:auto}
+.slide.prev{transform:translateX(-40px)}
+.kick{color:var(--red);font-weight:700;letter-spacing:.08em;font-size:14px;text-transform:uppercase}
+h1{font-size:clamp(28px,6vw,54px);line-height:1.15;font-weight:800}
+h2{font-size:clamp(22px,4.5vw,38px);font-weight:800;line-height:1.2}
+p.lead{font-size:clamp(15px,2.4vw,20px);color:var(--mut);max-width:720px}
+.dot-red{display:inline-block;width:.6em;height:.6em;border-radius:50%;background:var(--red);box-shadow:0 0 14px var(--red);vertical-align:.08em;margin-right:.3em}
+img.shot{max-width:min(880px,92vw);max-height:52dvh;border:1px solid #2b3038;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:760px}
+.chip{background:var(--pn);border:1px solid #2b3038;border-radius:999px;padding:7px 15px;font-size:14px;font-weight:600}
+.chip b{color:var(--blue)}
+.two{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;align-items:center}
+.two img.shot{max-height:44dvh;max-width:min(440px,88vw)}
+.tag{display:inline-block;background:#2a1412;color:#ffb0a8;border:1px solid var(--red);border-radius:6px;padding:3px 12px;font-size:13px;font-weight:700}
+.go{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:clamp(16px,2.6vw,22px);padding:14px 34px;border-radius:12px;box-shadow:0 10px 30px rgba(232,37,26,.4)}
+.go.ghost{background:transparent;color:var(--ink);border:1px solid #39424d;box-shadow:none;font-size:15px;padding:11px 22px}
+.feat{color:var(--go);font-weight:700}
+/* 하단 컨트롤 */
+#bar{position:fixed;left:0;right:0;bottom:0;height:62px;display:flex;align-items:center;gap:14px;padding:0 18px;background:linear-gradient(0deg,rgba(10,12,14,.92),transparent);z-index:5}
+#dots{display:flex;gap:8px;flex:1;justify-content:center}
+#dots i{width:9px;height:9px;border-radius:50%;background:#394049;cursor:pointer;transition:.2s}
+#dots i.on{background:var(--red);transform:scale(1.25)}
+.nav{background:var(--pn);border:1px solid #2b3038;color:var(--ink);width:44px;height:44px;border-radius:50%;font-size:20px;cursor:pointer}
+.nav:hover{border-color:#4f5a66}
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;transition:width .3s;z-index:6}
+.home{position:fixed;top:14px;left:16px;z-index:6;color:var(--mut);text-decoration:none;font-size:14px;background:rgba(24,27,31,.8);border:1px solid #2b3038;border-radius:8px;padding:6px 12px}
+.home:hover{color:var(--ink)}
+.hint{position:fixed;top:16px;right:16px;z-index:6;color:var(--mut);font-size:12.5px}
+@media(max-width:640px){.hint{display:none}.slide{padding:60px 18px 80px}}
+</style></head><body>
+<div id="prog"></div>
+<a class="home" href="./">← 홈</a>
+<div class="hint">← → 키 · 클릭 · 스와이프로 넘기기</div>
+<div id="deck">
+ <section class="slide">
+  <div class="kick">SHOT DESK</div>
+  <h1><span class="dot-red"></span>대본으로 촬영을<br>3D로 미리 설계하다</h1>
+  <p class="lead">방송·영화 현장의 사전 시각화(프리비즈)를 누구나 쉽게. 장소·인물·카메라·조명·동선을 미리 짜 보세요.</p>
+  <img class="shot" src="img/02-main.jpg" alt="첫 화면">
+ </section>
+
+ <section class="slide">
+  <div class="kick">어디서나</div>
+  <h2>맥 · 아이폰 · 안드로이드 · PC<br>설치 없이 주소 하나로</h2>
+  <p class="lead">브라우저만 있으면 어느 기기에서든 바로 실행돼요. 윈도우는 오프라인 실행 파일(exe)로도 쓸 수 있어요.</p>
+  <div class="chips"><span class="chip">🖥️ <b>맥 · 윈도우</b></span><span class="chip">📱 <b>아이폰 · 안드로이드</b></span><span class="chip">⚡ <b>설치 불필요</b></span></div>
+ </section>
+
+ <section class="slide">
+  <div class="kick">01 · 대본에서 시작</div>
+  <h2>대본을 넣으면<br>씬 · 샷 · 동선이 자동으로</h2>
+  <p class="lead">대본을 붙여 넣으면 씬을 나누고, 인물·카메라·샷 리스트와 움직임(동선)을 초안으로 만들어 줘요.</p>
+  <img class="shot" src="img/05-report.jpg" alt="동선·카메라 제안">
+ </section>
+
+ <section class="slide">
+  <div class="kick">02 · 3D 배치 · 카메라</div>
+  <h2>렌즈를 바꾸면<br>찍힐 화면이 바로 보여요</h2>
+  <p class="lead">카페·거실·거리 등 세트에 인물·카메라·조명을 끌어 놓고, 초점거리·높이·앵글에 따른 실제 프레임을 미리 확인해요.</p>
+  <img class="shot" src="img/08-camera.jpg" alt="카메라 설정">
+ </section>
+
+ <section class="slide">
+  <div class="kick">03 · 멀티캠</div>
+  <h2>카메라 A · B · C를<br>한눈에 비교</h2>
+  <p class="lead">인물이 둘 이상이면 카메라 3대를 자동 배치하고, 멀티 뷰로 편집점을 정해요. 카메라끼리 걸리는 샷은 자동으로 짚어 줘요.</p>
+  <div class="two"><img class="shot" src="img/10-multi.jpg" alt="멀티 뷰"><img class="shot" src="img/26-check.jpg" alt="씬 점검"></div>
+ </section>
+
+ <section class="slide">
+  <div class="kick">04 · 조명</div>
+  <h2>분위기를 읽고<br>조명을 추천해요</h2>
+  <p class="lead">낮/밤·창문·대본 분위기를 읽어 조명 기법을 제안·배치하고, 회색 점토 보기로 빛의 방향과 색만 따로 확인해요.</p>
+  <div class="two"><img class="shot" src="img/21-clay.jpg" alt="조명 확인"><img class="shot" src="img/15-plot.jpg" alt="조명 플랜"></div>
+ </section>
+
+ <section class="slide">
+  <div class="kick">05 · 내보내기</div>
+  <h2>스틸 · 영상 · 샷 리스트 ·<br>장소 맵 · 스토리보드</h2>
+  <p class="lead">제작 회의와 스텝 공유에 바로 쓰는 결과물을 한 번에. 영상은 MP4, 샷 리스트는 엑셀용으로 나와요.</p>
+  <img class="shot" src="img/16-storyboard.jpg" alt="스토리보드">
+ </section>
+
+ <section class="slide">
+  <div class="kick">06 · AI 제작</div>
+  <span class="tag">AI 자동 생성 바로 전 단계까지</span>
+  <h2>AI 영상 도구용<br>제작 패키지를 만들어요</h2>
+  <p class="lead">영문 프롬프트·참고 영상·인물 이미지·장소 맵을 묶음(.zip)으로. <span class="feat">드리미나·Pollo·힉스필드</span>에 넣어 영상으로 만들어요.</p>
+  <img class="shot" src="img/28-aipack.jpg" alt="AI 제작 패키지">
+ </section>
+
+ <section class="slide">
+  <div class="kick">07 · 저장</div>
+  <h2>구글 드라이브에<br>자동으로 정리·저장</h2>
+  <p class="lead">연결하면 내 드라이브에 ‘샷 데스크’ 폴더가 생기고, 프로젝트별 폴더에 저장물이 자동으로 올라가요. 앱은 자신이 만든 파일만 접근해요.</p>
+  <div class="chips"><span class="chip">📁 <b>자동 폴더</b></span><span class="chip">🔒 <b>drive.file — 내 다른 파일은 못 봄</b></span></div>
+ </section>
+
+ <section class="slide">
+  <div class="kick">시작하기</div>
+  <h1><span class="dot-red"></span>지금 열어 보세요</h1>
+  <p class="lead">설치 없이 바로 시작. 처음엔 샘플 〈떠나는 날〉이 열려 있어요.</p>
+  <div class="two" style="gap:12px">
+   <a class="go" href="app.html">▶ 샷 데스크 실행</a>
+   <a class="go ghost" href="./">매뉴얼 · 가이드 보기</a>
+  </div>
+ </section>
+</div>
+<div id="bar">
+ <button class="nav" id="prev" aria-label="이전">‹</button>
+ <div id="dots"></div>
+ <button class="nav" id="next" aria-label="다음">›</button>
+</div>
+<script>
+(function(){
+  var S=[].slice.call(document.querySelectorAll('.slide')),i=0,
+      dots=document.getElementById('dots'),prog=document.getElementById('prog');
+  S.forEach(function(_,n){var d=document.createElement('i');d.onclick=function(){go(n)};dots.appendChild(d)});
+  var D=[].slice.call(dots.children);
+  function go(n){
+    n=Math.max(0,Math.min(S.length-1,n));
+    S.forEach(function(s,k){s.classList.toggle('on',k===n);s.classList.toggle('prev',k<n)});
+    D.forEach(function(d,k){d.classList.toggle('on',k===n)});
+    prog.style.width=((n)/(S.length-1)*100)+'%';
+    i=n;
+    try{location.hash=n?('s'+(n+1)):''}catch(e){}
+  }
+  document.getElementById('next').onclick=function(){go(i+1)};
+  document.getElementById('prev').onclick=function(){go(i-1)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key==='PageDown'||e.key===' ')go(i+1);
+    else if(e.key==='ArrowLeft'||e.key==='PageUp')go(i-1);
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);
+  });
+  // 클릭으로 넘기기(버튼·링크 제외)
+  document.getElementById('deck').addEventListener('click',function(e){
+    if(e.target.closest('a,button'))return;
+    go(e.clientX < window.innerWidth*0.35 ? i-1 : i+1);
+  });
+  // 스와이프
+  var x0=null;
+  addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  addEventListener('touchend',function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>45)go(i+(dx<0?1:-1));x0=null},{passive:true});
+  var h=(location.hash.match(/s(\d+)/)||[])[1];
+  go(h?(+h-1):0);
+})();
+</script>
+</body></html>
