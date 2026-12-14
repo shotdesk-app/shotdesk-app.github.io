@@ -122,4 +122,10 @@ document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1);
 var h=(location.hash.match(/step(\d+)/)||[])[1];go(h?(+h-1):0);
 </script>
 <script data-goatcounter="https://shotdesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>/* 클릭 이벤트 집계(무료): PDF 열기·앱 실행·외부 링크 */
+addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var g=window.goatcounter;if(!g||!g.count)return;var h=a.getAttribute('href')||'';
+if(/\.pdf(\?|$)/i.test(h)){g.count({path:(/빠른|quick/i.test(a.textContent)?'빠른시작PDF':'사용설명서PDF'),title:'PDF 열기',event:true});}
+else if(/(^|\/)app\.html/.test(h)){g.count({path:'앱실행',title:'앱 실행 클릭',event:true});}
+else if(/^https?:\/\//i.test(h)&&a.hostname&&a.hostname!==location.hostname){g.count({path:'외부-'+a.hostname,title:'외부 링크',event:true});}
+},true);</script>
 </body></html>
