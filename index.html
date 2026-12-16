@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>샷 데스크 (Shot Desk)</title>
+<title data-en="Shot Desk · Previs tool">샷 데스크 (Shot Desk)</title>
 <style>
 :root{--ink:#1b1f24;--mut:#5d6773;--ln:#e2e6ea;--red:#e8251a;--bg:#f6f8fa}
 *{box-sizing:border-box}
@@ -12,10 +12,12 @@ a{color:#1a73e8;text-decoration:none}
 .topbar .in{max-width:900px;margin:0 auto;display:flex;align-items:center;gap:8px;padding:10px 16px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px;margin-right:auto}
 .brand .dot{width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
-.topbar nav{display:flex;gap:4px;flex-wrap:wrap}
+.topbar nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
 .topbar nav a{color:var(--ink);font-weight:600;font-size:14px;padding:7px 12px;border-radius:7px}
 .topbar nav a:hover{background:var(--bg)}
 .topbar nav a.run{background:var(--red);color:#fff}
+.langtoggle{cursor:pointer;background:#ece4ff!important;color:#4a3a7e!important;border:1px solid #b69cff;font-weight:700!important}
+.langtoggle:hover{filter:brightness(.97)}
 .wrap{max-width:900px;margin:0 auto;padding:28px 20px 60px}
 /* 히어로 */
 .hero{text-align:center;padding:30px 10px 10px}
@@ -42,52 +44,54 @@ footer{margin-top:40px;color:var(--mut);font-size:14px;border-top:1px solid var(
 .tag{display:inline-block;background:#fff3cd;color:#7a5a00;border-radius:5px;padding:1px 9px;font-size:13px;font-weight:700}
 </style></head><body>
 <div class="topbar"><div class="in">
- <span class="brand"><span class="dot"></span>샷 데스크</span>
+ <span class="brand"><span class="dot"></span><span data-en="Shot Desk">샷 데스크</span></span>
  <nav>
-  <a class="run" href="app.html">▶ 실행</a>
-  <a href="deck.html">소개</a>
-  <a href="tour.html">가이드 투어</a>
-  <a href="docs/quickstart.pdf" target="_blank" rel="noopener">빠른 시작</a>
-  <a href="docs/manual.pdf" target="_blank" rel="noopener">사용설명서</a>
-  <a href="privacy.html">개인정보</a>
+  <a class="run" href="app.html" data-en="&#9654; Run">▶ 실행</a>
+  <a href="deck.html" data-en="Overview">소개</a>
+  <a href="tour.html" data-en="Guide tour">가이드 투어</a>
+  <a href="docs/quickstart.pdf" target="_blank" rel="noopener" data-en="Quick start">빠른 시작</a>
+  <a href="docs/manual.pdf" target="_blank" rel="noopener" data-en="Manual">사용설명서</a>
+  <a href="privacy.html" data-en="Privacy">개인정보</a>
+  <a class="langtoggle" role="button" tabindex="0">EN</a>
  </nav>
 </div></div>
 
 <div class="wrap">
 <div class="hero">
- <h1>대본으로 촬영을 3D로 미리 설계 <span class="tag">Shot Desk</span></h1>
- <p class="sub">방송·영화 현장의 사전 시각화(프리비즈)를 누구나 쉽게 — 장소·인물·카메라·조명·동선을 미리 짜 보세요.</p>
+ <h1 data-en='Design your shoot in 3D from the script <span class="tag">Shot Desk</span>'>대본으로 촬영을 3D로 미리 설계 <span class="tag">Shot Desk</span></h1>
+ <p class="sub" data-en="Previsualization for film and broadcast, made easy for everyone — plan locations, cast, cameras, lighting and blocking in advance.">방송·영화 현장의 사전 시각화(프리비즈)를 누구나 쉽게 — 장소·인물·카메라·조명·동선을 미리 짜 보세요.</p>
  <div class="cta">
-  <a class="btn run" href="app.html">▶ 샷 데스크 실행</a>
-  <a class="btn ghost" href="deck.html">소개 데크 보기</a>
+  <a class="btn run" href="app.html" data-en="&#9654; Run Shot Desk">▶ 샷 데스크 실행</a>
+  <a class="btn ghost" href="deck.html" data-en="View intro deck">소개 데크 보기</a>
  </div>
- <p class="note">설치 없이 브라우저에서 바로 실행 · 맥 · 아이폰 · 안드로이드 · 윈도우 공통<br>(윈도우용 오프라인 실행 파일(exe)은 별도 배포 파일을 사용하세요)</p>
+ <p class="note" data-en="Runs in the browser, no install &middot; Mac &middot; iPhone &middot; Android &middot; Windows<br>(For a Windows offline executable (exe), use the separate distribution file.)">설치 없이 브라우저에서 바로 실행 · 맥 · 아이폰 · 안드로이드 · 윈도우 공통<br>(윈도우용 오프라인 실행 파일(exe)은 별도 배포 파일을 사용하세요)</p>
 </div>
 
 <div class="grid">
- <a class="tile" href="deck.html"><div class="ic">🎬</div><b>소개 데크</b><span>넘기면서 보는 기능 소개 (3분)</span></a>
- <a class="tile" href="tour.html"><div class="ic">🧭</div><b>가이드 투어</b><span>스크린샷으로 단계별 따라 하기 (11단계)</span></a>
- <a class="tile" href="docs/quickstart.pdf" target="_blank" rel="noopener"><div class="ic">📄</div><b>빠른 시작 (PDF)</b><span>한 번에 훑는 2장 안내</span></a>
- <a class="tile" href="docs/manual.pdf" target="_blank" rel="noopener"><div class="ic">📘</div><b>사용설명서 (PDF)</b><span>스크린샷 포함 전체 매뉴얼</span></a>
+ <a class="tile" href="deck.html"><div class="ic">🎬</div><b data-en="Intro deck">소개 데크</b><span data-en="Flip-through feature overview (3 min)">넘기면서 보는 기능 소개 (3분)</span></a>
+ <a class="tile" href="tour.html"><div class="ic">🧭</div><b data-en="Guide tour">가이드 투어</b><span data-en="Step-by-step with screenshots (11 steps)">스크린샷으로 단계별 따라 하기 (11단계)</span></a>
+ <a class="tile" href="docs/quickstart.pdf" target="_blank" rel="noopener"><div class="ic">📄</div><b data-en="Quick start (PDF)">빠른 시작 (PDF)</b><span data-en="A 2-page at-a-glance guide">한 번에 훑는 2장 안내</span></a>
+ <a class="tile" href="docs/manual.pdf" target="_blank" rel="noopener"><div class="ic">📘</div><b data-en="Manual (PDF)">사용설명서 (PDF)</b><span data-en="Full manual with screenshots">스크린샷 포함 전체 매뉴얼</span></a>
 </div>
 
-<p>샷 데스크는 영상 제작 전에 <b>장소·인물·카메라·조명·동선</b>을 3D로 미리 짜 보는 프로그램입니다. 대본을 넣으면 씬·샷·동선·카메라를 자동으로 초안 생성하고, 카메라 화면 미리보기·멀티캠 비교·조명 추천과 스틸·영상(MP4)·샷 리스트·장소 맵·스토리보드 내보내기, AI 영상 도구(드리미나·Pollo·힉스필드 등)용 제작 패키지까지 만들 수 있습니다.</p>
+<p data-en="Shot Desk is a tool for planning your <b>locations, cast, cameras, lighting and blocking</b> in 3D before you shoot. Drop in a script and it auto-drafts scenes, shots, blocking and cameras; you get camera preview, multicam comparison and lighting suggestions, plus exports for stills, video (MP4), shot lists, location maps and storyboards, and a production package for AI video tools (Dreamina, Pollo, Higgsfield, etc.).">샷 데스크는 영상 제작 전에 <b>장소·인물·카메라·조명·동선</b>을 3D로 미리 짜 보는 프로그램입니다. 대본을 넣으면 씬·샷·동선·카메라를 자동으로 초안 생성하고, 카메라 화면 미리보기·멀티캠 비교·조명 추천과 스틸·영상(MP4)·샷 리스트·장소 맵·스토리보드 내보내기, AI 영상 도구(드리미나·Pollo·힉스필드 등)용 제작 패키지까지 만들 수 있습니다.</p>
 
-<h2>Google Drive 연동</h2>
-<div class="card">
+<h2 data-en="Google Drive integration">Google Drive 연동</h2>
+<div class="card" data-en='Shot Desk can save your work (videos, images, zips, etc.) to <b>your own Google Drive</b> whenever you choose. Once connected, a &ldquo;Shot Desk&rdquo; folder is created in your Drive and files are saved per project. The app uses only the permission to access <b>files it created itself</b> (<code>drive.file</code>); it never views or touches your other Drive files. See the <a href="privacy.html">Privacy Policy</a> for details.'>
 샷 데스크는 사용자가 원할 때 <b>자신의 Google Drive</b>에 작업 결과(영상·이미지·zip 등)를 저장할 수 있습니다. 연결하면 내 드라이브에 ‘샷 데스크’ 폴더가 자동으로 만들어지고 프로젝트별 폴더에 저장됩니다.
 이때 앱은 <b>자신이 만든 파일만</b> 접근하는 권한(<code>drive.file</code>)만 사용하며, 사용자의 다른 Drive 파일은 보거나 다루지 않습니다.
 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 참고하세요.
 </div>
 
-<h2>문의</h2>
-<p>문의: <a href="mailto:flame21c@gmail.com">flame21c@gmail.com</a></p>
+<h2 data-en="Contact">문의</h2>
+<p data-en='Contact: <a href="mailto:flame21c@gmail.com">flame21c@gmail.com</a>'>문의: <a href="mailto:flame21c@gmail.com">flame21c@gmail.com</a></p>
 
-<footer>
+<footer data-en='&copy; 2026 Shot Desk &middot; This public page introduces the Shot Desk app and serves the Google OAuth consent screen.<br><a href="privacy.html">Privacy Policy</a>'>
 © 2026 Shot Desk · 이 페이지는 샷 데스크 앱의 소개와 Google OAuth 동의 화면용 공개 페이지입니다.<br>
 <a href="privacy.html">개인정보처리방침</a>
 </footer>
 </div>
+<script src="site-i18n.js"></script>
 <script data-goatcounter="https://shotdesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>/* 클릭 이벤트 집계(무료): PDF 열기·앱 실행·외부 링크 */
 addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var g=window.goatcounter;if(!g||!g.count)return;var h=a.getAttribute('href')||'';

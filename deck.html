@@ -36,84 +36,86 @@ img.shot{max-width:min(880px,92vw);max-height:52dvh;border:1px solid #2b3038;bor
 #prog{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;transition:width .3s;z-index:6}
 .home{position:fixed;top:14px;left:16px;z-index:6;color:var(--mut);text-decoration:none;font-size:14px;background:rgba(24,27,31,.8);border:1px solid #2b3038;border-radius:8px;padding:6px 12px}
 .home:hover{color:var(--ink)}
-.hint{position:fixed;top:16px;right:16px;z-index:6;color:var(--mut);font-size:12.5px}
+.hint{position:fixed;top:16px;right:100px;z-index:6;color:var(--mut);font-size:12.5px}
+.langtoggle{position:fixed;top:12px;right:14px;z-index:7;background:#ece4ff;color:#4a3a7e;border:1px solid #b69cff;border-radius:8px;padding:6px 12px;font-size:14px;font-weight:700;cursor:pointer}
 @media(max-width:640px){.hint{display:none}.slide{padding:60px 18px 80px}}
 </style></head><body>
 <div id="prog"></div>
-<a class="home" href="./">← 홈</a>
-<div class="hint">← → 키 · 클릭 · 스와이프로 넘기기</div>
+<a class="home" href="./" data-en="&#8592; Home">← 홈</a>
+<a class="langtoggle" role="button" tabindex="0">EN</a>
+<div class="hint" data-en="&#8592; &#8594; keys &middot; click &middot; swipe to move">← → 키 · 클릭 · 스와이프로 넘기기</div>
 <div id="deck">
  <section class="slide">
   <div class="kick">SHOT DESK</div>
-  <h1><span class="dot-red"></span>대본으로 촬영을<br>3D로 미리 설계하다</h1>
-  <p class="lead">방송·영화 현장의 사전 시각화(프리비즈)를 누구나 쉽게. 장소·인물·카메라·조명·동선을 미리 짜 보세요.</p>
+  <h1 data-en='<span class="dot-red"></span>Design your shoot<br>in 3D from the script'><span class="dot-red"></span>대본으로 촬영을<br>3D로 미리 설계하다</h1>
+  <p class="lead" data-en="Previsualization for film and broadcast, made easy for everyone. Plan locations, cast, cameras, lighting and blocking in advance.">방송·영화 현장의 사전 시각화(프리비즈)를 누구나 쉽게. 장소·인물·카메라·조명·동선을 미리 짜 보세요.</p>
   <img class="shot" src="img/02-main.jpg" alt="첫 화면">
  </section>
 
  <section class="slide">
-  <div class="kick">어디서나</div>
-  <h2>맥 · 아이폰 · 안드로이드 · PC<br>설치 없이 주소 하나로</h2>
-  <p class="lead">브라우저만 있으면 어느 기기에서든 바로 실행돼요. 윈도우는 오프라인 실행 파일(exe)로도 쓸 수 있어요.</p>
-  <div class="chips"><span class="chip">🖥️ <b>맥 · 윈도우</b></span><span class="chip">📱 <b>아이폰 · 안드로이드</b></span><span class="chip">⚡ <b>설치 불필요</b></span></div>
+  <div class="kick" data-en="Anywhere">어디서나</div>
+  <h2 data-en="Mac &middot; iPhone &middot; Android &middot; PC<br>one link, no install">맥 · 아이폰 · 안드로이드 · PC<br>설치 없이 주소 하나로</h2>
+  <p class="lead" data-en="Runs on any device with a browser. On Windows you can also use an offline executable (exe).">브라우저만 있으면 어느 기기에서든 바로 실행돼요. 윈도우는 오프라인 실행 파일(exe)로도 쓸 수 있어요.</p>
+  <div class="chips"><span class="chip" data-en="🖥️ <b>Mac &middot; Windows</b>">🖥️ <b>맥 · 윈도우</b></span><span class="chip" data-en="📱 <b>iPhone &middot; Android</b>">📱 <b>아이폰 · 안드로이드</b></span><span class="chip" data-en="⚡ <b>No install</b>">⚡ <b>설치 불필요</b></span></div>
  </section>
 
  <section class="slide">
-  <div class="kick">01 · 대본에서 시작</div>
-  <h2>대본을 넣으면<br>씬 · 샷 · 동선이 자동으로</h2>
-  <p class="lead">대본을 붙여 넣으면 씬을 나누고, 인물·카메라·샷 리스트와 움직임(동선)을 초안으로 만들어 줘요.</p>
+  <div class="kick" data-en="01 &middot; Start from the script">01 · 대본에서 시작</div>
+  <h2 data-en="Drop in a script<br>and get scenes, shots and blocking">대본을 넣으면<br>씬 · 샷 · 동선이 자동으로</h2>
+  <p class="lead" data-en="Paste a script and it splits scenes and drafts cast, cameras, shot lists and movement (blocking).">대본을 붙여 넣으면 씬을 나누고, 인물·카메라·샷 리스트와 움직임(동선)을 초안으로 만들어 줘요.</p>
   <img class="shot" src="img/05-report.jpg" alt="동선·카메라 제안">
  </section>
 
  <section class="slide">
-  <div class="kick">02 · 3D 배치 · 카메라</div>
-  <h2>렌즈를 바꾸면<br>찍힐 화면이 바로 보여요</h2>
-  <p class="lead">카페·거실·거리 등 세트에 인물·카메라·조명을 끌어 놓고, 초점거리·높이·앵글에 따른 실제 프레임을 미리 확인해요.</p>
+  <div class="kick" data-en="02 &middot; 3D layout &middot; cameras">02 · 3D 배치 · 카메라</div>
+  <h2 data-en="Change the lens<br>and see the frame instantly">렌즈를 바꾸면<br>찍힐 화면이 바로 보여요</h2>
+  <p class="lead" data-en="Drag cast, cameras and lights onto a cafe, living-room or street set, and preview the real frame for each focal length, height and angle.">카페·거실·거리 등 세트에 인물·카메라·조명을 끌어 놓고, 초점거리·높이·앵글에 따른 실제 프레임을 미리 확인해요.</p>
   <img class="shot" src="img/08-camera.jpg" alt="카메라 설정">
  </section>
 
  <section class="slide">
-  <div class="kick">03 · 멀티캠</div>
-  <h2>카메라 A · B · C를<br>한눈에 비교</h2>
-  <p class="lead">인물이 둘 이상이면 카메라 3대를 자동 배치하고, 멀티 뷰로 편집점을 정해요. 카메라끼리 걸리는 샷은 자동으로 짚어 줘요.</p>
+  <div class="kick" data-en="03 &middot; Multicam">03 · 멀티캠</div>
+  <h2 data-en="Compare cameras A &middot; B &middot; C<br>at a glance">카메라 A · B · C를<br>한눈에 비교</h2>
+  <p class="lead" data-en="With two or more cast, three cameras are placed automatically; pick edit points in multi-view. Shots where cameras catch each other are flagged automatically.">인물이 둘 이상이면 카메라 3대를 자동 배치하고, 멀티 뷰로 편집점을 정해요. 카메라끼리 걸리는 샷은 자동으로 짚어 줘요.</p>
   <div class="two"><img class="shot" src="img/10-multi.jpg" alt="멀티 뷰"><img class="shot" src="img/26-check.jpg" alt="씬 점검"></div>
  </section>
 
  <section class="slide">
-  <div class="kick">04 · 조명</div>
-  <h2>분위기를 읽고<br>조명을 추천해요</h2>
-  <p class="lead">낮/밤·창문·대본 분위기를 읽어 조명 기법을 제안·배치하고, 회색 점토 보기로 빛의 방향과 색만 따로 확인해요.</p>
+  <div class="kick" data-en="04 &middot; Lighting">04 · 조명</div>
+  <h2 data-en="Reads the mood<br>and suggests lighting">분위기를 읽고<br>조명을 추천해요</h2>
+  <p class="lead" data-en="Reads day/night, windows and the script mood to suggest and place lighting techniques; a gray-clay view isolates light direction and color.">낮/밤·창문·대본 분위기를 읽어 조명 기법을 제안·배치하고, 회색 점토 보기로 빛의 방향과 색만 따로 확인해요.</p>
   <div class="two"><img class="shot" src="img/21-clay.jpg" alt="조명 확인"><img class="shot" src="img/15-plot.jpg" alt="조명 플랜"></div>
  </section>
 
  <section class="slide">
-  <div class="kick">05 · 내보내기</div>
-  <h2>스틸 · 영상 · 샷 리스트 ·<br>장소 맵 · 스토리보드</h2>
-  <p class="lead">제작 회의와 스텝 공유에 바로 쓰는 결과물을 한 번에. 영상은 MP4, 샷 리스트는 엑셀용으로 나와요.</p>
+  <div class="kick" data-en="05 &middot; Export">05 · 내보내기</div>
+  <h2 data-en="Stills &middot; video &middot; shot list &middot;<br>location map &middot; storyboard">스틸 · 영상 · 샷 리스트 ·<br>장소 맵 · 스토리보드</h2>
+  <p class="lead" data-en="Deliverables ready for production meetings and crew sharing, all at once. Video exports as MP4, shot lists for spreadsheets.">제작 회의와 스텝 공유에 바로 쓰는 결과물을 한 번에. 영상은 MP4, 샷 리스트는 엑셀용으로 나와요.</p>
   <img class="shot" src="img/16-storyboard.jpg" alt="스토리보드">
  </section>
 
  <section class="slide">
-  <div class="kick">06 · AI 제작</div>
-  <span class="tag">AI 자동 생성 바로 전 단계까지</span>
-  <h2>AI 영상 도구용<br>제작 패키지를 만들어요</h2>
-  <p class="lead">영문 프롬프트·참고 영상·인물 이미지·장소 맵을 묶음(.zip)으로. <span class="feat">드리미나·Pollo·힉스필드</span>에 넣어 영상으로 만들어요.</p>
+  <div class="kick" data-en="06 &middot; AI production">06 · AI 제작</div>
+  <span class="tag" data-en="Right up to the AI generation step">AI 자동 생성 바로 전 단계까지</span>
+  <h2 data-en="Builds a production package<br>for AI video tools">AI 영상 도구용<br>제작 패키지를 만들어요</h2>
+  <p class="lead" data-en='English prompts, reference videos, cast images and location maps in one bundle (.zip). Feed it into <span class="feat">Dreamina, Pollo, Higgsfield</span> to generate video.'>영문 프롬프트·참고 영상·인물 이미지·장소 맵을 묶음(.zip)으로. <span class="feat">드리미나·Pollo·힉스필드</span>에 넣어 영상으로 만들어요.</p>
   <img class="shot" src="img/28-aipack.jpg" alt="AI 제작 패키지">
  </section>
 
  <section class="slide">
-  <div class="kick">07 · 저장</div>
-  <h2>구글 드라이브에<br>자동으로 정리·저장</h2>
-  <p class="lead">연결하면 내 드라이브에 ‘샷 데스크’ 폴더가 생기고, 프로젝트별 폴더에 저장물이 자동으로 올라가요. 앱은 자신이 만든 파일만 접근해요.</p>
-  <div class="chips"><span class="chip">📁 <b>자동 폴더</b></span><span class="chip">🔒 <b>drive.file — 내 다른 파일은 못 봄</b></span></div>
+  <div class="kick" data-en="07 &middot; Save">07 · 저장</div>
+  <h2 data-en="Organize and save<br>to Google Drive automatically">구글 드라이브에<br>자동으로 정리·저장</h2>
+  <p class="lead" data-en="Once connected, a Shot Desk folder is created in your Drive and outputs are uploaded per project. The app accesses only the files it created.">연결하면 내 드라이브에 ‘샷 데스크’ 폴더가 생기고, 프로젝트별 폴더에 저장물이 자동으로 올라가요. 앱은 자신이 만든 파일만 접근해요.</p>
+  <div class="chips"><span class="chip" data-en="📁 <b>Auto folders</b>">📁 <b>자동 폴더</b></span><span class="chip" data-en="🔒 <b>drive.file — cannot see your other files</b>">🔒 <b>drive.file — 내 다른 파일은 못 봄</b></span></div>
  </section>
 
  <section class="slide">
-  <div class="kick">시작하기</div>
-  <h1><span class="dot-red"></span>지금 열어 보세요</h1>
-  <p class="lead">설치 없이 바로 시작. 처음엔 샘플 〈떠나는 날〉이 열려 있어요.</p>
+  <div class="kick" data-en="Get started">시작하기</div>
+  <h1 data-en='<span class="dot-red"></span>Open it now'><span class="dot-red"></span>지금 열어 보세요</h1>
+  <p class="lead" data-en="Start right away, no install. A sample, &lsaquo;The Day I Leave&rsaquo;, is open to begin with.">설치 없이 바로 시작. 처음엔 샘플 〈떠나는 날〉이 열려 있어요.</p>
   <div class="two" style="gap:12px">
-   <a class="go" href="app.html">▶ 샷 데스크 실행</a>
-   <a class="go ghost" href="./">매뉴얼 · 가이드 보기</a>
+   <a class="go" href="app.html" data-en="&#9654; Run Shot Desk">▶ 샷 데스크 실행</a>
+   <a class="go ghost" href="./" data-en="Manual &middot; guides">매뉴얼 · 가이드 보기</a>
   </div>
  </section>
 </div>
@@ -156,6 +158,7 @@ img.shot{max-width:min(880px,92vw);max-height:52dvh;border:1px solid #2b3038;bor
   go(h?(+h-1):0);
 })();
 </script>
+<script src="site-i18n.js"></script>
 <script data-goatcounter="https://shotdesk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>/* 클릭 이벤트 집계(무료): PDF 열기·앱 실행·외부 링크 */
 addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var g=window.goatcounter;if(!g||!g.count)return;var h=a.getAttribute('href')||'';
